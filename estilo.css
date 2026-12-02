@@ -130,6 +130,9 @@ color: white;
 /* =================================
    HISTORIA DEL MOLINO
 ================================= */
+#bannercentro {
+background-image: url("img/banner.centro.png");
+}
 
 .historia-molino {
     grid-column: 1 / -1;
